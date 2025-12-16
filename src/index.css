@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Work Sans", sans-serif;
+  --font-titles: "Orbitron", sans-serif;
+
+  --color-background: #06151A;
+  --color-components: #212121;
+  --color-primary: #17D9B1;
+  --color-secondary: #33353F;
+
+  --text-tiny: 0.625rem; /* 10px */
+  --text-s: 
+}
